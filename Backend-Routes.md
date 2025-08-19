@@ -1,5 +1,5 @@
 —-Pokemon
-# GET /pokemon - List all Pokémon
+GET /pokemon - List all Pokémon
 POST /pokemon - Add a Pokémon
 GET /pokemon/:id - View one Pokémon
 PATCH /pokemon/:id - Update Pokémon
